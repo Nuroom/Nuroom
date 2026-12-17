@@ -10,7 +10,7 @@ I build practical AI solutions for real business pain points, not demos, working
 
 - **AI agents & automation**;  take repetitive, manual work off your team's plate
 - **Custom AI web apps**;  built, shipped, and live, like the projects below
-- **Data → decisions**;  turn scattered records into clean reports and dashboards
+- **Data to decisions**;  turn scattered records into clean reports and dashboards
 - **AI chatbots & content workflows**;  answer customers faster, create content at scale
 
 ## How I work

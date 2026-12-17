@@ -4,14 +4,14 @@
 
 **AI Engineer | Canada**
 
-I build practical AI solutions for real business pain points — not demos, working software that saves time, cuts costs, and turns messy work into clear decisions.
+I build practical AI solutions for real business pain points, not demos, working software that saves time, cuts costs, and turns messy work into clear decisions.
 
 ## What I do for clients
 
-- **AI agents & automation** — take repetitive, manual work off your team's plate
-- **Custom AI web apps** — built, shipped, and live, like the projects below
-- **Data → decisions** — turn scattered records into clean reports and dashboards
-- **AI chatbots & content workflows** — answer customers faster, create content at scale
+- **AI agents & automation**  take repetitive, manual work off your team's plate
+- **Custom AI web apps**  built, shipped, and live, like the projects below
+- **Data → decisions**  turn scattered records into clean reports and dashboards
+- **AI chatbots & content workflows**  answer customers faster, create content at scale
 
 ## How I work
 

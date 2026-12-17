@@ -21,7 +21,7 @@ I build practical AI solutions for real business pain points, not demos, working
 
 ## Featured project
 
-### [GlucoMate](https://nuroom.github.io/GlucoMate/) — diabetes health companion app
+### [GlucoMate](https://nuroom.github.io/GlucoMate/); Diabetes Health Companion App
 
 A complete web app: blood sugar logging, medication reminders, daily walking goals, food net-carb tracking, and a weekly report to show your doctor. Local-only data, no diagnosis or treatment advice.
 
